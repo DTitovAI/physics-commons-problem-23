@@ -1,0 +1,3 @@
+Verified 582 centres and 491 terminal boxes with exact rational arithmetic.
+Maximum squared norm in the constrained region = 3.
+Spherical covering radius = acos(1/sqrt(3)) < 60 degrees.

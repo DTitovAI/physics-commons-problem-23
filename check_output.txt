@@ -1,0 +1,7 @@
+d=5: 40 vectors, valid kissing configuration (record 40): match, dimension score 30.0000  (0.0s)
+d=6: 72 vectors, valid kissing configuration (record 72): match, dimension score 30.0000  (0.0s)
+d=7: 126 vectors, valid kissing configuration (record 126): match, dimension score 30.0000  (0.0s)
+d=9: 306 vectors, valid kissing configuration (record 306): match, dimension score 30.0000  (0.0s)
+d=10: 500 vectors, valid kissing configuration (record 510): below, dimension score 26.6508  (0.0s)
+d=11: 582 vectors, valid kissing configuration (record 604): below, dimension score 22.5751  (0.0s)
+{"valid": true, "level": "A", "milestone": "L1", "score": 27.3064, "message": "6/6 dimensions checked (0 beat, 4 match); missing: none; using built-in records (records file not present); 0.1s", "records_version": "db8ebee793e1", "instances": {"5": {"N": 40, "record": 40, "status": "match", "score": 30.0, "m": 1, "norm": "2"}, "6": {"N": 72, "record": 72, "status": "match", "score": 30.0, "m": 1, "norm": "8"}, "7": {"N": 126, "record": 126, "status": "match", "score": 30.0, "m": 1, "norm": "8"}, "9": {"N": 306, "record": 306, "status": "match", "score": 30.0, "m": 1, "norm": "4"}, "10": {"N": 500, "record": 510, "status": "below", "score": 26.6508, "m": 1, "norm": "4"}, "11": {"N": 582, "record": 604, "status": "below", "score": 22.5751, "m": 1, "norm": "4"}}}
